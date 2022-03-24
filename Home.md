@@ -4,15 +4,35 @@
 The MOM (Master of Menu) application by Cooking DUCS is the perfect application for the unexperienced chef. Our goal is to make everyone the master of their menu.
 
 ## Table of Contents
-* [General Info](#general-info)
 * [System Inception](system-inception)
 * [Sprint 0](sprint-0)
 * [Sprint 1](sprint-1)
 * [About Us](#about-us)
   
-
-## General Info
-
-
 ## About Us
+The members of Cooking DUCS.
 
+
+#### Project Manager
+&nbsp;&nbsp;&nbsp;&nbsp;Samuel Rudqvist
+
+---
+#### Team Manager
+&nbsp;&nbsp;&nbsp;&nbsp;Sean McCarthy
+
+---
+#### Technical Leader
+&nbsp;&nbsp;&nbsp;&nbsp;Rei Terasawa
+
+---
+#### Tool Master
+&nbsp;&nbsp;&nbsp;&nbsp;Julian Fisher
+
+---
+
+#### Team Values
+- Honesty
+- Understanding
+- Openness
+- Helpful
+- Teamwork
