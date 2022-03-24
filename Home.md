@@ -5,22 +5,13 @@ The MOM (Master of Menu) application by Cooking DUCS is the perfect application 
 
 ## Table of Contents
 * [General Info](#general-info)
-* [System Inception](#system-inception)
-* [Sprint 0](#sprint-0)
-* [Sprint 1](#sprint-1)
+* [System Inception](system-inception)
+* [Sprint 0](sprint-0)
+* [Sprint 1](sprint-1)
 * [About Us](#about-us)
   
 
 ## General Info
-
-
-## System Inception
-
-
-## Sprint 0
-
-
-## Sprint 1
 
 
 ## About Us
