@@ -1,1 +1,1 @@
-### &copy; 2022 by Master Of Menu Software Engineering: MCS Department Drury University
+### &copy; 2022 by Cooking DUCS Software Engineering: MCS Department Drury University
