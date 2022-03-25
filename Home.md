@@ -30,7 +30,7 @@ The members of Cooking DUCS.
 
 ---
 
-#### Team Values
+## Team Values
 - Honesty
 - Understanding
 - Openness
