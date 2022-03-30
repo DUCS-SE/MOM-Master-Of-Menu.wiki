@@ -22,6 +22,13 @@ The System Inception model of the Master Of Menu application. This model provide
 
 
 ## Risk Analysis
+#### Business Goals
+| **ID**   | **Business Goal** |
+| -----    | ----------------- |
+| Bus-Usrs | Teach users that many meals can be cooked with the simple      ingredients they already have.|
+| Bus-Val  | Help users save money by using what they already have at home. |
+| Bus-Eas  | Create an easy way to find recipes. |
+| Bus-Exp  | Help expose users to recipes they wouldn’t have known about otherwise. |
 
 
 ## Effort Estimate
