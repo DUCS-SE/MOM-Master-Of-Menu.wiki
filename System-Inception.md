@@ -32,7 +32,7 @@ The System Inception model of the Master Of Menu application. This model provide
 
 ### Business Risks
 | **ID**   | **Business Risk** | **Description** |
-| -----    | ----------------- | --------------- |
+| ---------| ----------------- | --------------- |
 | Bus-R-1  | The App fails to meet the acceptance criteria. | Failure to meet acceptance criteria will affect the launch date for the app and could affect establishment of the reputation needed to capture the market. |
 | Bus-R-2  | The app fails to work on all major platforms. | If the app fails to not work on one of the major platforms, then we will fail to reach that audience. |
 | Bus-R-3  | A security weakness in the app causes app and/0r supporting system failure. | This app is about helping people find recipes to help them cook dinner. If they find harmful recipes or even receive viruses from the usage of our app, this could reflect negatively on the business. |
