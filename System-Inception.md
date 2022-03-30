@@ -28,3 +28,4 @@ The System Inception model of the Master Of Menu application. This model provide
 
 
 ## Initial Architecture
+<img src="images/Initial_Architecture.png" width="550" height="380">
