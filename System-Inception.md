@@ -24,7 +24,7 @@ The System Inception model of the Master Of Menu application. This model provide
 ### Backlog
 | **Label** | **User Story** |
 | :---      |  :------       |
-| Login | As a Child or MOM I want to be able to log in to the application |
+| Login | As a *Child* or *MOM* I want to be able to log in to the application |
 | Search for recipe | As a *Child*, I want to view a list of recipes that only use the ingredients I have, so that I can cook without having to go to the store. |
 | Make a profile | As a *Child* I want to be able to make a profile on the application.|
 | Save a recipe | As a *Child* I want to be able to save recipes that I enjoyed to my profile so that I can find them easily. |
