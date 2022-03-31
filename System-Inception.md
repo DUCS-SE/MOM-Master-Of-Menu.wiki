@@ -14,10 +14,32 @@ The System Inception model of the Master Of Menu application. This model provide
 ---
 
 ## Requirements
-### &nbsp;&nbsp;&nbsp;&nbsp;Product Users
-### &nbsp;&nbsp;&nbsp;&nbsp;Backlog
-### &nbsp;&nbsp;&nbsp;&nbsp;Use Case Diagram
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/simple_use_case_diagram.png" width="400" height="">
+### Product Users
+| **User** | **Description** | 
+| :---     |  :------        |
+| Child    | A Child is a person who needs a recipe. |
+| MOM      | A MOM is a person who uploads recipes to the app. A MOM can use the app like a Child but a Child can not upload recipes. |
+
+
+### Backlog
+| **Label** | **User Story** |
+| :---      |  :------       |
+| Login | As a Child or MOM I want to be able to log in to the application |
+| Search for recipe | As a *Child*, I want to view a list of recipes that only use the ingredients I have, so that I can cook without having to go to the store. |
+| Make a profile | As a *Child* I want to be able to make a profile on the application.|
+| Save a recipe | As a *Child* I want to be able to save recipes that I enjoyed to my profile so that I can find them easily. |
+| Rate recipes | As a *Child* I want to be able to rate recipes so other children can know which recipes are liked and disliked. |
+| Commenting | As a *Child* I want to be able to comment on recipes, that way I can let others know exactly what I thought about the recipe. |
+| App read recipe to child | As a *Child* I want to hear the recipe when I am cooking. |
+| Upload recipe | As a *MOM* I want to be able to upload recipes so that the children using the application can have more recipes to choose from. |
+| Validate uploaded | As a *MOM* I want all recipes that are uploaded to be validated so that they are not harmful to my children. |
+
+
+
+### Use Case Diagram
+The following diagram shows the requirements model of the Master Of Menu application. Functional requirements are represented using a green background, non-functional requirements are represented using a purple background and security requirements are represented using a yellow background.  
+
+<img src="images/simple_use_case_diagram.png" width="400" height="">
 
 ## Technology Plan
 | **Technology** | **Experience Rating** |
