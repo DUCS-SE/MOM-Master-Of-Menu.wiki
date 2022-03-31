@@ -41,6 +41,8 @@ The following diagram shows the requirements model of the Master Of Menu applica
 
 <img src="images/simple_use_case_diagram.png" width="400" height="">
 
+---
+
 ## Technology Plan
 | **Technology** | **Experience Rating** |
 | :-----          |  :--:                 |
@@ -69,7 +71,7 @@ The following diagram shows the requirements model of the Master Of Menu applica
 4. Moderate
 5. Extensive
 
-
+---
 
 
 
@@ -115,9 +117,12 @@ The following diagram shows the requirements model of the Master Of Menu applica
 | Tech-R-3  | Little experience with tools needed to develop the app. | - | H | H | H |
 | Tech-R-4  | Time for the developer to work on the project is limited due to the demands of their class schedule. | M | - | - | - |
 
+---
 
 ## Effort Estimate
 
+
+---
 
 ## Initial Architecture
 <img src="images/Initial-Architecture.png" width="550" height="380">
