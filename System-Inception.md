@@ -17,8 +17,39 @@ The System Inception model of the Master Of Menu application. This model provide
 ### &nbsp;&nbsp;&nbsp;&nbsp;Product Users
 ### &nbsp;&nbsp;&nbsp;&nbsp;Backlog
 ### &nbsp;&nbsp;&nbsp;&nbsp;Use Case Diagram
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/simple_use_case_diagram.png" width="400" height="">
 
 ## Technology Plan
+| **Technology** | **Experience Rating** |
+| -----          |  :--:                 |
+| **Phone App Technologies** | |
+| iOS | None |
+| Android | None |
+| Flutter | None |
+| React Native | None |
+| **Application & Web Development** | |
+| JavaScript | Moderate |
+| React.js | Small Scale |
+| HTML 5 | Moderate |
+| CSS | Moderate |
+| Java | Small Scale |
+| Iconic Framework | None |
+| **Web Server** | |
+| PHP | Small Scale |
+| Node.js | Small Scale |
+| **Database** | |
+| MySQL | Small Scale |
+| MongoDB | Small Scale |
+### Experience Rate Scaling
+1. None
+2. Tutorial
+3. Small Scale
+4. Moderate
+5. Extensive
+
+
+
+
 
 
 ## Risk Analysis
