@@ -21,7 +21,7 @@ The System Inception model of the Master Of Menu application. This model provide
 
 ## Technology Plan
 | **Technology** | **Experience Rating** |
-| -----          |  :--:                 |
+| :-----          |  :--:                 |
 | **Phone App Technologies** | |
 | iOS | None |
 | Android | None |
