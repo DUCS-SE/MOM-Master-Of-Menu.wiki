@@ -120,6 +120,37 @@ The following diagram shows the requirements model of the Master Of Menu applica
 ---
 
 ## Effort Estimate
+### Nominal Effort Calculation
+| **Screen** | **Complexity** | **Obj Points** | **Notes** |
+| ----       |  ----          | :--:           | -----     |
+| Recipe Page | Difficult | 3 | View a single recipe from a list of recipes |
+| Edit Ingredient List | Medium | 2 | Edit what ingredients you have in your pantry |
+| Browse Recipes | Simple | 1 | Browse recipes based on what ingredients you have |
+| Saved Recipes | Simple | 2 | Save, and view saved recipes that you like |
+| **Subscreens** | | | |
+| Search Screen | Difficult | 3 | Search for recipes based on ingredients, complexity, food allergies, cooking utensils, type of food |
+| Comments | Simple | 1 | Comment on recipes to give feedback |
+| Sign Up | Simple | 1 | Create an account to access all features of the application |
+| Login | Simple | 1 | Login to the app to access your saved information |
+| Screen Total | | 14 | |
+| Server Components | 2@10 | 20 | |
+| Server Side API | 3GL | 10 | |
+| Client Side Code | 3GL | 10 | |
+| **Total Object Points** | | **54** | |
+
+### Effort Estimation 
+#### Assumptions
+* Productivity (PROD)
+    * PROD estimate is nominal (7)
+    * Justification: 
+* No code re-use is anticipated, Adjusted Effort = Nominal Effort(NOP) = 54 object points
+* Effort Estimate in person months (PM)
+    * Effort(PM) = 54/7 7.7 Person Months
+* Effort in Calendar Schedule
+    * 4 team members @ 6 hours per week each.
+    * 96 hours (24x4) per month on the project.
+    * 11.22 months - (140hours/person month x 7.7 person month)/96 hours/month
+
 
 
 ---
