@@ -157,3 +157,7 @@ The following diagram shows the requirements model of the Master Of Menu applica
 
 ## Initial Architecture
 <img src="images/Initial-Architecture.png" width="550" height="380">
+
+---
+
+Updated 04/04/2022
