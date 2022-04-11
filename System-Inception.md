@@ -160,4 +160,26 @@ The following diagram shows the requirements model of the Master Of Menu applica
 
 ---
 
-Updated 04/04/2022
+
+## System Inception Presentation
+<img src="images/System-Inception-Presentation-Slide-1.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-2.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-3.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-4.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-5.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-6.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-7.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-8.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-9.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-10.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-11.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-12.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-13.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-14.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-15.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-16.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-17.png" width="550">
+<img src="images/System-Inception-Presentation-Slide-18.png" width="550">
+
+
+Updated 04/10/2022
