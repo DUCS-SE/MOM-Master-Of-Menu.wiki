@@ -50,6 +50,7 @@ Sprint 1 will focus on the basic functionality of the MOM application. The user 
 
 ## Risk Analysis
 | **ID** | **Technical Risk** | **Mitigation** |
+| ---- | ---- | ----  |
 | Tech-R-1 | Limited experience designing an app. | Schedule for and work through online tutorials/classes. |
 | Tech-R-2 | Limited experience developing an app. | Schedule for and work through online tutorials/classes. |
 | Tech-R-3 | Little experience with tools needed to develop the app. | Schedule for and work through online tutorials/classes and read through the documentation on the tools needed to develop the app. |
