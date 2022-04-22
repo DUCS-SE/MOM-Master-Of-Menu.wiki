@@ -141,7 +141,7 @@ The following diagram shows the requirements model of the Master Of Menu applica
 ### Effort Estimation 
 #### Assumptions
 * Productivity (PROD)
-    * PROD estimate is low (7) - updated
+    * PROD estimate is low (7) - updated (04/12/22)
     * Justification: 
 * No code re-use is anticipated, Adjusted Effort = Nominal Effort(NOP) = 54 object points
 * Effort Estimate in person months (PM)
@@ -182,4 +182,4 @@ The following diagram shows the requirements model of the Master Of Menu applica
 <img src="images/System-Inception-Presentation-Slide-18.png" width="550">
 
 
-Updated 04/10/2022
+Updated 04/12/2022
