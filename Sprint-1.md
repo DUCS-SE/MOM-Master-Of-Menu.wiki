@@ -14,8 +14,8 @@ Sprint 1 will focus on the basic functionality of the MOM application. The user 
 ### Backlog
 | **Label** | **User Story** |
 | :---      |  :------       |
-| Search Recipe | As a |
-| Input Ingredients | As a |
+| Search Recipe | As a Child I want to be able to search for recipes so that I can find new recipes. |
+| Input Ingredients | As a Child I want to be able to input the ingredients I have at home, so that I can recieve recipes that use only what I have. |
 
 
 ### Use Case Model
