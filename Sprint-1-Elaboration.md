@@ -57,7 +57,12 @@ WIP
 
 
 ## Sprint 1 Acceptance Plan
-
+### Search Recipe Use Case
+After the completion of Sprint 1 the following functionality of the Search Recipe Use Case will be implemented:  
+* The user will be able to enter in ingredients.  
+* The user will be able to save the ingredient list to a database (ingredients list will not have functionality)  
+* The user can search for a recipe.  
+* A set list of recipes will be retrieved from data base and displayed for user.  
 
 ## Sprint 1 Architecture
 
