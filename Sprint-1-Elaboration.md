@@ -67,6 +67,9 @@ After the completion of Sprint 1 the following functionality of the Search Recip
 * The user can search for a recipe.  
 * A set list of recipes will be retrieved from data base and displayed for user.  
 
+#### Input Ingredients Use Case
+
+
 ### Testing Methodology
 An alpha test will be conducted by the developers to verify that each of the functionalities listed are implemented. Most of the functionalities can be verified by visual inspection.
 
