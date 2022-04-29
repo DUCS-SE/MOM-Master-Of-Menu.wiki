@@ -1,5 +1,5 @@
 # MOM - Sprint 1
-Sprint 1 will focus on the basic functionality of the MOM application. The user stories chosen for sprint 1 are the Input Ingredients story and the Search Recipe story. Thhe implementation of these strories will show both the User Interface of as well as the core functionality of our application.
+Sprint 1 will focus on the basic functionality of the MOM application. The user stories chosen for sprint 1 are the Input Ingredients story and the Search Recipe story. The implementation of these strories will show both the User Interface of as well as the core functionality of our application.
 
 * [Requirements](#initial-requirements)  
     * [Backlog](#backlog)
