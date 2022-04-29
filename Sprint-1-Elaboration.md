@@ -51,13 +51,12 @@ Insert explanation here
 
 ## Design
 ### Elaboration Class Diagram
-WIP
+<img src="images/ElaborationImages/ElaborationClassDiagram.png" width="800">
 
 ### Elaboration Architechture
 
 
 ## Sprint 1 Acceptance Plan
-
 
 ### Functionality Tested
 #### Search Recipe Use Case
