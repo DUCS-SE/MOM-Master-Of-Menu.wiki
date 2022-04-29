@@ -1,5 +1,5 @@
 # MOM - Sprint 1 Elaboration
-Insert explanation here
+The System Elaboration model of the Master Of Menu application. This model provides the initial requirements, object analysis for the user stories, class diagram, architecture and acceptance plan.
 
 * [Requirements](#initial-requirements)  
     * [Backlog](#backlog)
