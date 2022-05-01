@@ -54,7 +54,7 @@ The System Elaboration model of the Master Of Menu application. This model provi
 <img src="images/ElaborationImages/ElaborationClassDiagram.png" width="800">
 
 ### Elaboration Architechture
-
+<img src="images/ElaborationImages/ElaborationArchitecture.png" width="800">
 
 ## Sprint 1 Acceptance Plan
 
