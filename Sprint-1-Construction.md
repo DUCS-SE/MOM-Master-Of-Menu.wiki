@@ -1,7 +1,41 @@
 # MOM - Sprint 1 Construction
 
-## Data Design
+* [Requirements](#initial-requirements)  
+    * [Backlog](#backlog)
+    * [Use Case Model](#use-case-model)
+    * [Actor Details](#actor-details)
+    * [Search Recipe Construction Scenario](#search-recipe-construction-scenario)
+
+* [Design](#design)
+    * [Class Design (Static Structural Design)](#class-design)
+    * [User Interface Design](#user-interface-design)
+    * [Data Design](#data-design)
+    * [Component and Deployment Design (Decomposition)](#component-and-deployment-design)
+    
+
+## Requirements
+
+### Backlog
+| **Label** | **User Story** |
+| :---      |  :------       |
+| Search Recipe | As a Child I want to be able to search for recipes so that I can find new recipes. |
+| Input Ingredients | As a Child I want to be able to input the ingredients I have at home, so that I can recieve recipes that use only what I have.  |
+### Use Case Model
+
+### Actor Details
+| **Actor** | **Description** |
+| :---      |  :------       |
+| Child | A child is a user who needs a recipe. |
+### Search Recipe Construction Scenario
+
+## Design
+
+### Class Design (Static Structural Design)
+
+### User Interface Design
+
+### Data Design
 <img src="images/ConstructionImages/DataDesign.png" width="800">
 
-## Component and Deployment Design (Decomposition)
+### Component and Deployment Design (Decomposition)
 <img src="images/ConstructionImages/ComponentandDeploymentDesign.png" width="800">
