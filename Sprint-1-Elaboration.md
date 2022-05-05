@@ -63,7 +63,7 @@ The System Elaboration model of the Master Of Menu application. This model provi
 After the completion of Sprint 1 the following functionality of the Search Recipe Use Case will be implemented:  
 
 * The user can search for a recipe.  
-* A set list of recipes will be retrieved from data base and displayed for user.  
+* A set list of recipes will be retrieved from database and displayed to the user.  
 
 #### Input Ingredients Use Case
 After the completion of Sprint 1 the following functionality of the Input Ingredients Use Case will be implemented:  
