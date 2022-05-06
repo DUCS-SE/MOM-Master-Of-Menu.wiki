@@ -27,6 +27,7 @@
 | :---      |  :------       |
 | Child | A child is a user who needs a recipe. |
 ### Search Recipe Construction Scenario
+<img src="images/ConstructionImages/constructionScenario.png" width="800">
 
 ## Design
 
