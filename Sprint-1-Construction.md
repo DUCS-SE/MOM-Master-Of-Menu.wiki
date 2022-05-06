@@ -31,8 +31,10 @@
 ## Design
 
 ### Class Design (Static Structural Design)
+<img src="images/ConstructionImages/ClassDiagram.png" width="800">
 
 ### User Interface Design
+<img src="images/ConstructionImages/ui.png" width="800">
 
 ### Data Design
 <img src="images/ConstructionImages/DataDesign.png" width="800">
